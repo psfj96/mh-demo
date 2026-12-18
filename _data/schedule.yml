@@ -1,0 +1,16 @@
+heading: Join Us This Week
+photo: /images/entrance.webp
+photo_alt: The front doors of Messiah's House with the Welcome sign and service times
+times:
+  - name: Bible Connection
+    when: Sundays 10 AM
+    note: Open the Word together before service
+  - name: Worship Experience
+    when: Sundays 11 AM
+    note: Praise, prayer and the preaching of the Word
+  - name: Wednesday Connections
+    when: Wednesdays 7 PM
+    note: Worship, Bible study, youth and kids
+  - name: Watch Online
+    when: Sundays 11 AM
+    note: Live on Facebook and YouTube

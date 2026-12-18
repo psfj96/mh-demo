@@ -1,0 +1,45 @@
+heading: Get Involved
+intro: There's a place for you at Messiah's House. Start with one of these this week.
+featured:
+  - title: Wednesday Connections
+    text: "Wednesdays at 7 PM: live worship, Bible study, and connections for youth and kids."
+    image: /images/wednesday-connections.webp
+    image_alt: The worship team on stage in purple shirts, one hand raised
+    focus: center 30%
+  - title: Community Outreach
+    text: Food pantry, back-to-school giveaways, health fairs and Worship in the Park.
+    image: /images/community-outreach.webp
+    image_alt: Volunteers sorting canned food donations
+    focus: center 40%
+tiles:
+  - title: Worship & Music
+    text: "[REHEARSAL DAY & TIME]"
+    image: /images/worship-music.webp
+    image_alt: The worship band playing drums, bass and keys
+    focus: center 40%
+  - title: Bible Connection
+    text: Sundays 10 AM
+    image: /images/bible-connection.webp
+    image_alt: A woman reading her Bible
+    focus: center 50%
+  - title: Youth
+    text: Wednesday Connections · 7 PM
+    image: /images/youth.webp
+    image_alt: Teenagers smiling and hugging
+    focus: center 30%
+  - title: Kids
+    text: Wednesday Connections · 7 PM
+    image: /images/kids.webp
+    image_alt: Children with hands folded in prayer
+    focus: center 30%
+  - title: Prayer
+    text: "[PRAYER MEETING DAY & TIME]"
+    image: /images/prayer.webp
+    image_alt: Hands folded in prayer over an open Bible
+    focus: center 50%
+  - title: Serve
+    text: "[TEAMS & HOW TO JOIN]"
+    image: /images/serve.webp
+    image_alt: Church members in purple shirts gathered at the front of the sanctuary
+    focus: center 30%
+footnote: New here? Stop by the Welcome Lounge before service and we'll help you find your place.
