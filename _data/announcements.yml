@@ -1,5 +1,5 @@
 banner:
-  show: false
+  show: true
 heading: Happening at Messiah's House
 items:
   - show: true
