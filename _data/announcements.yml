@@ -2,7 +2,7 @@ banner:
   show: true
 heading: Happening at Messiah's House
 items:
-  - show: false
+  - show: true
     title: Christmas Production
     when: Sunday, Dec 21 · 6 PM
     details: "[A SENTENCE ABOUT THE CHRISTMAS PRODUCTION]"
