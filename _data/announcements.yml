@@ -1,15 +1,9 @@
 banner:
   show: false
-  text: ""
-  link_label: ""
-  link: ""
 heading: Happening at Messiah's House
 items:
   - show: true
     title: Christmas Production
-    when: "[DATE & TIME]"
+    when: Sunday, Dec 21 · 6 PM
     details: "[A SENTENCE ABOUT THE CHRISTMAS PRODUCTION]"
-    image: ""
-    image_alt: ""
-    link_label: ""
-    link: ""
+    image: /images/935068834_1500449528939897_3875144752187831787_n.png
