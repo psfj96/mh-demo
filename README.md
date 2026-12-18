@@ -1,5 +1,9 @@
 # Messiah's House website (demo)
 
+**[✏️ Edit the website in Pages CMS](https://app.pagescms.org/github/psfj96/mh-demo/main)** · **[🌐 View the website](https://psfj96.github.io/mh-demo/)**
+
+If the edit link asks you to sign in, choose **Sign in with GitHub**. If it doesn't open the editor, go to https://app.pagescms.org and pick **mh-demo**.
+
 A proof-of-concept website for Messiah's House Assembly of God, hosted free on GitHub Pages and editable without code in Pages CMS.
 
 ## Editing the website (no code needed)
@@ -7,7 +11,7 @@ A proof-of-concept website for Messiah's House Assembly of God, hosted free on G
 1. Go to https://app.pagescms.org and sign in with GitHub.
 2. Open this repository.
 3. Pick a section on the left (Announcements, Service Times, Top Slideshow, and so on), make changes, and tap **Save**.
-4. GitHub rebuilds the site. Changes appear in about a minute.
+4. GitHub rebuilds the site in about a minute. To check, look at the dot beside the latest change at the top of the repo page: yellow means it's still building, a green check means it's live. Phones can keep showing the old page for up to 10 minutes, so add `?v=` and any word to the end of the link to see the new version right away.
 
 Every save is kept in the repository's history, so any change can be undone.
 
