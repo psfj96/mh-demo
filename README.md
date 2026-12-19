@@ -15,6 +15,14 @@ A proof-of-concept website for Messiah's House Assembly of God, hosted free on G
 
 Every save is kept in the repository's history, so any change can be undone.
 
+## Adding a new section
+
+1. In Pages CMS, open **Extra Sections** and tap **Add**.
+2. Pick a style: **Text + photo**, **Cards row**, **YouTube video**, **Banner with button**, **Photo gallery** or **Scripture or quote**.
+3. Fill it in, choose **Where it goes** and a **Background color**, and tap **Save**.
+
+Turn off **Show on website** to hide a section without deleting it. Sections in the same spot appear in the order they're listed, so drag them to reorder. A few sample sections are already there, switched off, so you can see how each style works.
+
 ## How it's built
 
 | Path | What it is |
@@ -22,6 +30,7 @@ Every save is kept in the repository's history, so any change can be undone.
 | `_data/*.yml` | The words, links and photo choices. Pages CMS edits these. |
 | `images/` | Photos. Uploads from Pages CMS land here. |
 | `index.html` | The page template. It reads from `_data/`. |
+| `_includes/extra-sections.html` | Draws the Extra Sections (`_data/sections.yml`). |
 | `assets/site.css`, `assets/site.js` | Styles, animations and the slideshow. |
 | `.pages.yml` | Tells Pages CMS which forms to show. |
 | `_config.yml` | GitHub Pages (Jekyll) settings. |

@@ -92,3 +92,74 @@ section[id]{scroll-margin-top:84px}
 
 /* ---- Announcements ---- */
 .newscard p{overflow-wrap:anywhere}
+
+/* ---- Colors used by Extra Sections ---- */
+:root{--x-dark:#22103A;--x-ink:#1E1430;--x-tint:#F5F1FA;--x-gold:#E7B53C;--x-label:#6B2FA0;--x-muted:#4A3F5C;--x-btn:#3B1764;--x-border:#E6DEF0;--x-darktext:#ECE4F6;--x-shade:rgba(18,6,32,.72)}
+
+/* ---- Extra Sections (added in Pages CMS > Extra Sections) ---- */
+.xsec{position:relative;overflow:hidden;padding:88px 28px;color:var(--x-ink)}
+.xsec .xwrap{position:relative;max-width:1180px;margin:0 auto}
+.xsec.bg-white{background:#FFFFFF}
+.xsec.bg-tint{background:var(--x-tint)}
+.xsec.bg-dark{background:var(--x-dark);color:#FFFFFF}
+.xsec.bg-gold{background:var(--x-gold);color:var(--x-ink)}
+.xcenter{text-align:center;margin-left:auto;margin-right:auto}
+.xeyebrow{margin:0 0 10px;font-family:Oswald,'Arial Narrow',sans-serif;font-weight:500;letter-spacing:.24em;font-size:15px;text-transform:uppercase;color:var(--x-label)}
+.bg-dark .xeyebrow{color:var(--x-gold)}
+.bg-gold .xeyebrow{color:var(--x-ink)}
+.xh2{margin:0 0 16px;font-family:Oswald,'Arial Narrow',sans-serif;font-weight:700;font-size:clamp(34px,4.5vw,52px);line-height:1.02;text-transform:uppercase;overflow-wrap:anywhere}
+.xh2.xbig{font-size:clamp(38px,6vw,72px)}
+.xtext{margin:0 0 26px;font-size:19px;color:var(--x-muted);max-width:36em;overflow-wrap:anywhere}
+.bg-dark .xtext{color:var(--x-darktext)}
+.bg-gold .xtext{color:var(--x-ink)}
+.xintro{margin-bottom:40px}
+.xtext.xcenter,.xbanner .xtext{margin-left:auto;margin-right:auto}
+.xbtn{background:var(--x-btn);color:#FFFFFF}
+.bg-dark .xbtn{background:var(--x-gold);color:var(--x-ink)}
+.bg-gold .xbtn{background:var(--x-ink);color:#FFFFFF}
+.xbtn:hover{color:#FFFFFF}
+.bg-dark .xbtn:hover{color:var(--x-ink)}
+
+/* text + photo */
+.xtp{display:flex;flex-wrap:wrap;align-items:center;gap:48px}
+.xtp-text{flex:1 1 420px;min-width:0}
+.xtp-img{flex:1 1 420px;width:100%;max-width:560px;aspect-ratio:4 / 3;object-fit:cover;border-radius:20px;display:block}
+.xtp-left{flex-direction:row-reverse}
+@media (max-width:900px){.xtp,.xtp-left{flex-direction:column-reverse;align-items:stretch;gap:32px}.xtp-text,.xtp-img{flex:0 0 auto}.xtp-img{max-width:none}}
+
+/* cards */
+.xcards{display:flex;flex-wrap:wrap;gap:18px;justify-content:center}
+.xcard{flex:1 1 300px;max-width:400px;display:flex;flex-direction:column;background:#FFFFFF;color:var(--x-ink);border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.bg-white .xcard{background:var(--x-tint)}
+.xcard-img{aspect-ratio:16 / 10;overflow:hidden;background:var(--x-border)}
+.xcard-img img{width:100%;height:100%;object-fit:cover;display:block}
+.xcard-body{padding:20px 22px 24px}
+.xcard-label{margin:0 0 4px;font-family:Oswald,'Arial Narrow',sans-serif;font-weight:600;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--x-label)}
+.xcard-title{margin:0;font-family:Oswald,'Arial Narrow',sans-serif;font-weight:700;font-size:24px;line-height:1.1;text-transform:uppercase;overflow-wrap:anywhere}
+.xcard-text{margin:8px 0 0;font-size:16px;color:var(--x-muted);overflow-wrap:anywhere}
+
+/* video */
+.xvideo{max-width:960px;margin:0 auto;aspect-ratio:16 / 9;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.xvideo iframe{width:100%;height:100%;border:0;display:block}
+
+/* banner */
+.xs-banner{padding:110px 28px}
+.xbanner{max-width:900px}
+.xbanner-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.xbanner-shade{position:absolute;inset:0;background:var(--x-shade)}
+
+/* gallery */
+.xgallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.xgal{position:relative;display:block;border-radius:14px;overflow:hidden;aspect-ratio:1 / 1;background:var(--x-border)}
+.xgal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+.xgal span{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;font-size:15px;color:#FFFFFF;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,0))}
+@media (hover:hover){.xgal:hover img{transform:scale(1.04)}}
+@media (max-width:520px){.xgallery{grid-template-columns:repeat(2,1fr);gap:10px}}
+
+/* scripture or quote */
+.xquote{margin:0 auto;max-width:900px;text-align:center}
+.xquote p{margin:0;font-family:'Atkinson Hyperlegible',Verdana,sans-serif;font-size:clamp(24px,3vw,34px);line-height:1.4;font-style:italic;overflow-wrap:anywhere}
+.xquote cite{display:block;margin-top:22px;font-style:normal;font-family:Oswald,'Arial Narrow',sans-serif;font-weight:600;letter-spacing:.2em;font-size:16px;text-transform:uppercase;color:var(--x-label)}
+.bg-dark .xquote cite{color:var(--x-gold)}
+.bg-gold .xquote cite{color:var(--x-ink)}
+@media (max-width:520px){.xsec{padding:64px 20px}.xs-banner{padding:84px 20px}}

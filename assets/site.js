@@ -35,6 +35,7 @@
  add(all('#give > div > *'),'',140);
  add(all('#vision > div > div > *'),'',90);
  add([one('#vision > div > img')],'rv-zoom',0);
+ all('.xsec .xwrap').forEach(function(w){add(Array.prototype.slice.call(w.children),'',90);});
  add([one('#visit img')],'rv-zoom',0);
  add(all('#visit > div > div > *'),'',90);
 

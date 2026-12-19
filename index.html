@@ -137,6 +137,8 @@
 </section>
 {%- endif %}
 
+{%- assign xs_at = "top" -%}{%- include extra-sections.html -%}
+
 <!-- Watch -->
 <section id="watch" style="position:relative;overflow:hidden;background:#22103A;color:#FFFFFF">
 {%- if w.background and w.background != "" %}
@@ -159,6 +161,8 @@
 </div>
 </section>
 
+{%- assign xs_at = "after_watch" -%}{%- include extra-sections.html -%}
+
 <!-- Join us -->
 <section id="about" style="background:#FFFFFF">
 <div style="max-width:1280px;margin:0 auto;padding:88px 28px">
@@ -179,6 +183,8 @@
 </div>
 </div>
 </section>
+
+{%- assign xs_at = "after_schedule" -%}{%- include extra-sections.html -%}
 
 <!-- Get involved -->
 <section id="ministries" style="background:#F5F1FA">
@@ -221,6 +227,8 @@
 </div>
 </section>
 
+{%- assign xs_at = "after_ministries" -%}{%- include extra-sections.html -%}
+
 <!-- Vision -->
 <section id="vision" style="background:#22103A;color:#FFFFFF">
 <div style="max-width:1280px;margin:0 auto;padding:96px 28px;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
@@ -247,6 +255,8 @@
 </div>
 </section>
 
+{%- assign xs_at = "after_vision" -%}{%- include extra-sections.html -%}
+
 <!-- Pastors -->
 <section id="pastors" style="background:#FFFFFF">
 <div style="max-width:1280px;margin:0 auto;padding:88px 28px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
@@ -265,6 +275,8 @@
 </div>
 </section>
 
+{%- assign xs_at = "after_pastors" -%}{%- include extra-sections.html -%}
+
 <!-- Give -->
 <section id="give" style="background:#E7B53C;color:#1E1430">
 <div style="max-width:1280px;margin:0 auto;padding:48px 28px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between">
@@ -277,6 +289,8 @@
 {%- endif %}
 </div>
 </section>
+
+{%- assign xs_at = "after_give" -%}{%- include extra-sections.html -%}
 
 <!-- Visit -->
 <section id="visit" style="background:#FFFFFF">
