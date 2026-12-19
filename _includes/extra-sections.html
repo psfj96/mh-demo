@@ -2,7 +2,8 @@
   Extra Sections, added by church staff in Pages CMS > Extra Sections.
   The page sets xs_at before including this file; only sections placed in that spot are drawn here.
 {%- endcomment -%}
-{%- for s in site.data.sections.items -%}
+{%- assign xs_list = xs_items | default: site.data.sections.items -%}
+{%- for s in xs_list -%}
 {%- unless s.show == false -%}
 {%- if s.position == xs_at -%}
 {%- assign bg = s.background | default: "white" -%}
